@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonne Année 2027 ✨</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="fireworksCanvas"></canvas>
+
+  <main class="wrapper">
+    <div class="badge">✨ Célébration & Nouveaux Départs ✨</div>
+
+    <h1>Bonne Année 2027</h1>
+    <p class="subtitle">
+      Que cette nouvelle année illumine vos projets, multiplie vos réussites et apporte santé, paix et prospérité à vous et à vos proches.
+    </p>
+
+    <!-- Compte à rebours -->
+    <section class="countdown" id="countdown">
+      <div class="time-box"><span id="days">00</span><small>Jours</small></div>
+      <div class="time-box"><span id="hours">00</span><small>Heures</small></div>
+      <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+      <div class="time-box"><span id="seconds">00</span><small>Secondes</small></div>
+    </section>
+
+    <!-- Carte interactive de personnalisation -->
+    <section class="wish-card">
+      <h2>Partagez vos vœux ✨</h2>
+      <p class="wish-message" id="wishDisplay">
+        « Je vous souhaite une merveilleuse année 2027 remplie de joie, d'audace et de grands succès ! »
+      </p>
+
+      <div class="form-group">
+        <input type="text" id="senderName" placeholder="Entrez votre prénom ou entreprise..." />
+        <button class="btn btn-gold" onclick="updateWish()">Personnaliser</button>
+        <button class="btn btn-whatsapp" onclick="shareWhatsApp()">Partager sur WhatsApp</button>
+      </div>
+    </section>
+
+    <!-- 3 Piliers de vœux -->
+    <section class="pillars">
+      <div class="pillar-item">
+        <div class="pillar-icon">🚀</div>
+        <h3>Ambition & Réussite</h3>
+        <p>Transformez chaque idée en projet concret et dépassez tous vos objectifs cette année.</p>
+      </div>
+      <div class="pillar-item">
+        <div class="pillar-icon">💛</div>
+        <h3>Santé & Sérénité</h3>
+        <p>Prenez soin de vous et savourez chaque instant précieux entouré de ceux que vous aimez.</p>
+      </div>
+      <div class="pillar-item">
+        <div class="pillar-icon">🌟</div>
+        <h3>Opportunités</h3>
+        <p>Que 2027 ouvre de nouvelles portes et vous apporte des rencontres inspirantes.</p>
+      </div>
+    </section>
+
+    <p class="hint">💡 Astuce : Cliquez n'importe où sur l'écran pour lancer un feu d'artifice !</p>
+  </main>
+
+ <script src="script.js"></script>
+</body>
+</html>
