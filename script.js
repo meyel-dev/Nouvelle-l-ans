@@ -25,20 +25,33 @@
     updateCountdown();
 
     /* --- 2. PERSONNALISATION & PARTAGE WHATSAPP --- */
-    function updateWish() {
+    const defaultWish = "Je vous souhaite une merveilleuse année 2027 remplie de joie, d'audace et de grands succès !";
+
+    function updateWish(showFirework = true) {
       const name = document.getElementById("senderName").value.trim();
       const display = document.getElementById("wishDisplay");
+
       if (name) {
         display.innerText = `« ${name} vous souhaite une merveilleuse année 2027 remplie de joie, d'audace et de grands succès ! ✨ »`;
-        launchFirework(window.innerWidth / 2, window.innerHeight / 3);
+        if (showFirework) {
+          launchFirework(window.innerWidth / 2, window.innerHeight / 3);
+        }
+      } else {
+        display.innerText = `« ${defaultWish} »`;
       }
     }
 
     function shareWhatsApp() {
       const text = document.getElementById("wishDisplay").innerText + "\n\n🎆 Bonne Année 2027 !";
-      const url = `https://wa.me{encodeURIComponent(text)}`;
-      window.open(url, "_blank");
+      const url = "https://wa.me/?text=" + encodeURIComponent(text);
+
+      const openedWindow = window.open(url, "_blank", "noopener,noreferrer");
+      if (!openedWindow) {
+        window.location.href = url;
+      }
     }
+
+    document.getElementById("senderName").addEventListener("input", () => updateWish(false));
 
     /* --- 3. FEUX D'ARTIFICE CANVAS --- */
     const canvas = document.getElementById("fireworksCanvas");

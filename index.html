@@ -17,7 +17,7 @@
   <main class="wrapper">
     <div class="badge">✨ Célébration & Nouveaux Départs ✨</div>
 
-    <h1>Bonne Année 2027</h1>
+    <h1>Bonne Année 2027 GDG CONGO</h1>
     <p class="subtitle">
       Que cette nouvelle année illumine vos projets, multiplie vos réussites et apporte santé, paix et prospérité à vous et à vos proches.
     </p>
@@ -38,9 +38,11 @@
       </p>
 
       <div class="form-group">
-        <input type="text" id="senderName" placeholder="Entrez votre prénom ou entreprise..." />
+        <input type="text" id="senderName" placeholder="Entrez votre prénom ou entreprise..." aria-label="Votre prénom ou entreprise" />
         <button class="btn btn-gold" onclick="updateWish()">Personnaliser</button>
-        <button class="btn btn-whatsapp" onclick="shareWhatsApp()">Partager sur WhatsApp</button>
+        <button type="button" class="btn btn-whatsapp" onclick="shareWhatsApp()" aria-label="Partager la carte sur WhatsApp">
+          Partager sur WhatsApp
+        </button>
       </div>
     </section>
 
@@ -66,6 +68,6 @@
     <p class="hint">💡 Astuce : Cliquez n'importe où sur l'écran pour lancer un feu d'artifice !</p>
   </main>
 
- <script src="script.js"></script>
+ <script src="script.js?v=20261229"></script>
 </body>
 </html>
